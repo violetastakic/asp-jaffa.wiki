@@ -1,5 +1,5 @@
 Visoka škola strukovnih studija za komunikacione i iformacione tehnologije.
-Student: Violeta Stakić 173/15
+          Student: Violeta Stakić 173/15
 
 Projekat je zamišljen i rađen kao blog post.
 Obrađeni su i dodavanje, izmena, brisanje , prikazivanje svih kao i jednog sledećih entiteta: korisnika, rola, slika, kategorija, komentara, i postova. 
@@ -10,4 +10,4 @@ Ulogovan ima i  mogućnost dodavanja postova, izmenu i brisanje. Dodavanje komen
 Admin dodaje, brise, menja sve ostale entitete.
 Na projektu je omogućen swagger, paginacija i pretraga, slanje maila kao i autorizacija. 
 Rađeni su Api i Web projekti.
-Dizajn baze podataka: **https://ibb.co/cK56J4v**
+Dijagam baze podataka: **https://ibb.co/cK56J4v**
