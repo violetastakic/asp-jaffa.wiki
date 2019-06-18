@@ -5,10 +5,8 @@ Obrađeni su i dodavanje, izmena, brisanje , prikazivanje svih kao i jednog sled
 Postoje dva tipa rola, admin i user.
 Neulogovan korisnik može videti sve postove,jedan post,komentare za postove i galeriju slika.
 Nakon pristupa samom projektu, korisniku se pruža mogućnost da se registruje pri čemu mu se šalje mail o uspešnoj registraciji sa parametrima za logovanje(username i password). 
-Ulogovan ima i  mogućnost dodavanja postova, izmenu i brisanje. Dodavanje komentara mu je takođe omogućeno.
-Admin dodaje, brise, menja sve ostale entitete.
-Na projektu je omogućen swagger, paginacija i pretraga, slanje maila kao i autorizacija. 
-Rađeni su Api i Web projekti.
+Na projektu je omogućen swagger, paginacija i pretraga, slanje maila kao i autorizacija. Samo su određene rute ograničene pristupom radi provere.
+Rađeni su Api i Web projekti. 
 
 
 
